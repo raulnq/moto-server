@@ -1,0 +1,6 @@
+@SnsProducer_HostAddress = http://localhost:5231
+
+GET {{SnsProducer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
